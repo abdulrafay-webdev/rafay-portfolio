@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'neon-pink': '#FF00FF',
+            'neon-purple': '#BF00FF',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-neon-pink to-neon-purple flex items-center justify-center">
+  <div class="bg-white p-8 rounded-2xl shadow-xl">
+    <h1 class="text-4xl font-bold text-neon-pink mb-4">
+      Tailwind CDN Test
+    </h1>
+    <p class="text-gray-600 mb-4">
+      If you see this with pink/purple colors, Tailwind works!
+    </p>
+    <button class="px-6 py-3 bg-neon-pink text-white rounded-lg">
+      Test Button
+    </button>
+  </div>
+</body>
+</html>
